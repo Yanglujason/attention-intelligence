@@ -1,0 +1,13 @@
+name: Replay checks
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node --check docs/ui.js && node test.js
+      - run: node evaluate.js compare launch 90

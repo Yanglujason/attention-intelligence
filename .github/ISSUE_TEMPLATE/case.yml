@@ -1,0 +1,19 @@
+name: Challenge a decision
+description: Share a fictional case where one detail changes when to interrupt.
+title: "[Case] "
+body:
+  - type: markdown
+    attributes:
+      value: Please use fictional details only. No real logs, customer data or credentials.
+  - type: textarea
+    id: setup
+    attributes:
+      label: Goal, next review, permissions and deadline
+    validations:
+      required: true
+  - type: textarea
+    id: pair
+    attributes:
+      label: What single change would reverse your decision, and why?
+    validations:
+      required: true
